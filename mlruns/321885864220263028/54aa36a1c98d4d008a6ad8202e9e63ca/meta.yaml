@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/cuday/Downloads/edp/mlruns/321885864220263028/54aa36a1c98d4d008a6ad8202e9e63ca/artifacts
+end_time: 1760969213084
+entry_point_name: ''
+experiment_id: '321885864220263028'
+lifecycle_stage: active
+run_id: 54aa36a1c98d4d008a6ad8202e9e63ca
+run_name: random_forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760969123668
+status: 3
+tags: []
+user_id: cuday

@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/cuday/Downloads/edp/mlruns/321885864220263028/models/m-e68b758fb8134971923593c91a34641e/artifacts
+creation_timestamp: 1760969171468
+experiment_id: '321885864220263028'
+last_updated_timestamp: 1760969177984
+model_id: m-e68b758fb8134971923593c91a34641e
+model_type: null
+name: model
+source_run_id: 54aa36a1c98d4d008a6ad8202e9e63ca
+status: 2
+status_message: null

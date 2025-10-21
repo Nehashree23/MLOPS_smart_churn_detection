@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/cuday/Downloads/edp/mlruns/321885864220263028/e59bb7e55b064e2a8c954c055832fe03/artifacts
+end_time: 1760969212032
+entry_point_name: ''
+experiment_id: '321885864220263028'
+lifecycle_stage: active
+run_id: e59bb7e55b064e2a8c954c055832fe03
+run_name: logistic_regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760969111018
+status: 3
+tags: []
+user_id: cuday

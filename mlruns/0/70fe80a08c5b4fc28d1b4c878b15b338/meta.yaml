@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/cuday/Downloads/edp/mlruns/0/70fe80a08c5b4fc28d1b4c878b15b338/artifacts
+end_time: 1760969419273
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 70fe80a08c5b4fc28d1b4c878b15b338
+run_name: transformer_logging
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760969419189
+status: 3
+tags: []
+user_id: cuday

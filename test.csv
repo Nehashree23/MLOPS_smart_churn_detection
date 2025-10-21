@@ -1,0 +1,11 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,PaperlessBilling,MonthlyCharges,TotalCharges,Monthly_x_tenure,InternetService,Contract,PaymentMethod,Churn
+0001,Male,0,Yes,No,5,Yes,No,Yes,No,Yes,No,Yes,No,Yes,70.35,350.5,351.75,Fiber optic,Month-to-month,Electronic check,Yes
+0002,Female,1,No,No,24,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,55.60,1334.4,1334.4,DSL,One year,Credit card (automatic),No
+0003,Female,0,Yes,Yes,12,No,No,No,No,Yes,Yes,Yes,Yes,No,80.50,966.0,966.0,Fiber optic,Month-to-month,Mailed check,Yes
+0004,Male,0,No,No,36,Yes,No,Yes,Yes,No,No,No,No,Yes,60.75,2187.0,2187.0,DSL,Two year,Bank transfer (automatic),No
+0005,Male,1,Yes,No,48,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,99.65,4775.2,4775.2,Fiber optic,Month-to-month,Electronic check,Yes
+0006,Female,0,No,No,18,Yes,No,Yes,Yes,No,No,No,Yes,Yes,65.50,1179.0,1188.5,DSL,One year,Credit card (automatic),No
+0007,Male,0,Yes,Yes,6,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,75.80,454.8,454.8,Fiber optic,Month-to-month,Electronic check,Yes
+0008,Female,1,No,Yes,30,No,No,Yes,No,Yes,No,Yes,Yes,No,55.90,1677.0,1677.0,DSL,Two year,Bank transfer (automatic),No
+0009,Male,0,Yes,No,42,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,95.00,3990.0,3990.0,Fiber optic,Month-to-month,Mailed check,Yes
+0010,Female,0,No,No,10,Yes,No,No,Yes,No,Yes,No,Yes,Yes,58.30,583.0,583.0,DSL,One year,Credit card (automatic),No

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/cuday/Downloads/edp/mlruns/0/67064f85fcb4425981012aa85ee1bd4e/artifacts
+end_time: 1760969087733
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 67064f85fcb4425981012aa85ee1bd4e
+run_name: data_splits
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760969087653
+status: 3
+tags: []
+user_id: cuday
